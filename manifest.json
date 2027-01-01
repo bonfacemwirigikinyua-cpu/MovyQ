@@ -21,7 +21,7 @@
       "purpose": "any maskable"
     }
   ],
-  "start_url": "/MovyQ/",
+  "start_url": "/movyq-live/",
   "display": "standalone",
   "theme_color": "#0F172A",
   "background_color": "#0F172A",
@@ -32,5 +32,5 @@
     "agriculture",
     "productivity"
   ],
-  "scope": "/MovyQ/"
+  "scope": "/movyq-live/"
 }
