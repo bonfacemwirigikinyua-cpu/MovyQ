@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/MovyQ/main.6d769d61.css",
-    "main.js": "/MovyQ/main.cb332c4d.js",
+    "main.js": "/MovyQ/main.c58ae05f.js",
     "482.2afbe98d.chunk.js": "/MovyQ/482.2afbe98d.chunk.js",
     "5.f2b6f498.chunk.js": "/MovyQ/5.f2b6f498.chunk.js",
     "14.eeca8ec2.chunk.js": "/MovyQ/14.eeca8ec2.chunk.js",
@@ -15,6 +15,6 @@
   },
   "entrypoints": [
     "main.6d769d61.css",
-    "main.cb332c4d.js"
+    "main.c58ae05f.js"
   ]
 }
