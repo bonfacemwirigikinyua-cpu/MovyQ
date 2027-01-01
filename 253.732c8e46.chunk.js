@@ -1,0 +1,1 @@
+"use strict";(globalThis.webpackChunkmovyq_frontend=globalThis.webpackChunkmovyq_frontend||[]).push([[253],{2253(s,e,n){n.d(e,{SplashScreenWeb:()=>h});var a=n(5528);class h extends a.E_{async show(s){}async hide(s){}}}}]);
