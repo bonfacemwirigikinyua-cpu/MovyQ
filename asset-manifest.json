@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/MovyQ/main.6d769d61.css",
-    "main.js": "/MovyQ/main.51ca4a3a.js",
+    "main.css": "/MovyQ/main.11e0f781.css",
+    "main.js": "/MovyQ/main.84b09fb8.js",
     "482.2afbe98d.chunk.js": "/MovyQ/482.2afbe98d.chunk.js",
     "5.f2b6f498.chunk.js": "/MovyQ/5.f2b6f498.chunk.js",
     "14.eeca8ec2.chunk.js": "/MovyQ/14.eeca8ec2.chunk.js",
@@ -14,7 +14,7 @@
     "index.html": "/MovyQ/index.html"
   },
   "entrypoints": [
-    "main.6d769d61.css",
-    "main.51ca4a3a.js"
+    "main.11e0f781.css",
+    "main.84b09fb8.js"
   ]
 }
