@@ -1,1 +1,2 @@
-MovyQ local receipt reader. OCR runs on device using Tesseract.js 6.0.1, Tesseract.js-core 6.0.0 and English LSTM data from @tesseract.js-data/eng 1.0.0. Apache License 2.0 notices included. No receipt image is uploaded to an OCR service.
+MovyQ uses Tesseract.js 6.0.1 and Tesseract.js-core 6.0.0 under Apache License 2.0; English LSTM language data from @tesseract.js-data/eng 1.0.0 (Tesseract tessdata_best integer model). Source upstream: https://github.com/naptha/tesseract.js ; https://github.com/naptha/tesseract.js-core ; https://github.com/naptha/tesseract.js-data ; https://github.com/tesseract-ocr/tessdata_best. 
+The browser downloads only the OCR engine and model, and processes the user's image locally. No image is sent to an OCR service by this feature.
