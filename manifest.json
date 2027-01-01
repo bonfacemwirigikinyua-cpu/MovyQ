@@ -1,6 +1,6 @@
 {
   "short_name": "MovyQ",
-  "name": "MovyQ - Optimizing Money. Creating Value.",
+  "name": "MovyQ",
   "description": "Optimizing Money. Creating Value. Delivering Quality Returns.",
   "icons": [
     {
@@ -21,7 +21,7 @@
       "purpose": "any maskable"
     }
   ],
-  "start_url": "/movyq-live/",
+  "start_url": "/MovyQ/",
   "display": "standalone",
   "theme_color": "#0F172A",
   "background_color": "#0F172A",
@@ -32,5 +32,5 @@
     "agriculture",
     "productivity"
   ],
-  "scope": "/movyq-live/"
+  "scope": "/MovyQ/"
 }
