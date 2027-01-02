@@ -1,6 +1,6 @@
-const CACHE = 'movyq-pages-2.3.0-eb8fec40';
+const CACHE = 'movyq-pages-2.4.0-ebfc7e83';
 const BASE = '/MovyQ/';
-const SHELL = ["/MovyQ/", "/MovyQ/index.html", "/MovyQ/manifest.json", "/MovyQ/favicon.ico", "/MovyQ/logo192.png", "/MovyQ/logo512.png", "/MovyQ/main.eb8fec40.js", "/MovyQ/main.fb0f7541.css"];
+const SHELL = ["/MovyQ/", "/MovyQ/index.html", "/MovyQ/manifest.json", "/MovyQ/favicon.ico", "/MovyQ/logo192.png", "/MovyQ/logo512.png", "/MovyQ/main.ebfc7e83.js", "/MovyQ/main.fb0f7541.css"];
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(k => k.startsWith('movyq-pages-') && k !== CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch', e => {
